@@ -28,5 +28,5 @@ ht-degree: 0%
 データパイプライン、アクティベーション、ダウンストリームのユースケースに焦点を当てて、Customer Journey Analyticsの導入においてデータを商品として扱う方法を理解します。
 
 <!-- 62_S113_3442460_59_data-as-a-product-planning-your-cja-implementation -->
->[!VIDEO](https://video.tv.adobe.com/v/3458332/?learn=on&enablevpops=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508757/?captions=jpn&learn=on&enablevpops=true)
 
